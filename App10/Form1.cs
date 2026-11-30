@@ -99,7 +99,7 @@ namespace App10
             else
             {
                 DialogResult respond = MessageBox.Show("You are in the last record. \nDo you want to move to" +
-                    "first Record?", "Next", MessageBoxButtons.YesNo, MessageBoxIcon.Question,
+                    "first Record? Are you sure?", "Next", MessageBoxButtons.YesNo, MessageBoxIcon.Question,
                     MessageBoxDefaultButton.Button1);
                 if (respond == DialogResult.Yes)
                 {
