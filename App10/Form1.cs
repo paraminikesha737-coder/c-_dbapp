@@ -168,7 +168,7 @@ namespace App10
 
         private void btnupdate_Click(object sender, EventArgs e)
         {
-            DialogResult = MessageBox.Show("Do you really want to update this selected record", "Update",
+            DialogResult = MessageBox.Show("Do you really want to update this selected record.Are you sure?", "Update",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (DialogResult == DialogResult.Yes)
             {
