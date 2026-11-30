@@ -69,7 +69,7 @@ namespace App10
 
                 MySqlCommand sqlcmd = new MySqlCommand(insertSQL, connection);
                 sqlcmd.ExecuteNonQuery();
-                MessageBox.Show("New Record Added!");
+                MessageBox.Show("New Record Added!","sandini");
 
 
                 this.getAllRecords();
